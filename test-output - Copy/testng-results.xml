@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-05T01:54:55 IST" name="Suite" finished-at="2026-01-05T01:55:20 IST" duration-ms="24575">
+    <groups>
+      <group name="Master">
+        <method signature="TC001_AccountRegistrationTest.Verify_Account_Registration()[pri:0, instance:testCases.TC001_AccountRegistrationTest@73971965]" name="Verify_Account_Registration" class="testCases.TC001_AccountRegistrationTest"/>
+        <method signature="TC002_loginTest.Verify_Login()[pri:0, instance:testCases.TC002_loginTest@46f902e0]" name="Verify_Login" class="testCases.TC002_loginTest"/>
+      </group> <!-- Master -->
+      <group name="Sanity">
+        <method signature="TC001_AccountRegistrationTest.Verify_Account_Registration()[pri:0, instance:testCases.TC001_AccountRegistrationTest@73971965]" name="Verify_Account_Registration" class="testCases.TC001_AccountRegistrationTest"/>
+      </group> <!-- Sanity -->
+      <group name="Regression">
+        <method signature="TC002_loginTest.Verify_Login()[pri:0, instance:testCases.TC002_loginTest@46f902e0]" name="Verify_Login" class="testCases.TC002_loginTest"/>
+      </group> <!-- Regression -->
+      <group name="master">
+        <method signature="TC004_SearchProductTest.verify_pruductSearch()[pri:0, instance:testCases.TC004_SearchProductTest@64f981e2]" name="verify_pruductSearch" class="testCases.TC004_SearchProductTest"/>
+        <method signature="TC005_AddToCartPageTest.verify_addToCart()[pri:0, instance:testCases.TC005_AddToCartPageTest@361abd01]" name="verify_addToCart" class="testCases.TC005_AddToCartPageTest"/>
+      </group> <!-- master -->
+    </groups>
+    <test started-at="2026-01-05T01:54:55 IST" name="Test" finished-at="2026-01-05T01:55:20 IST" duration-ms="24575">
+      <class name="testCases.TC005_AddToCartPageTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC005_AddToCartPageTest@361abd01]" started-at="2026-01-05T01:55:13 IST" name="setup" finished-at="2026-01-05T01:55:15 IST" duration-ms="2171" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_addToCart()[pri:0, instance:testCases.TC005_AddToCartPageTest@361abd01]" started-at="2026-01-05T01:55:15 IST" name="verify_addToCart" finished-at="2026-01-05T01:55:20 IST" duration-ms="4575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_addToCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC005_AddToCartPageTest@361abd01]" started-at="2026-01-05T01:55:20 IST" name="tearDown" finished-at="2026-01-05T01:55:20 IST" duration-ms="376" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC005_AddToCartPageTest -->
+      <class name="testCases.TC004_SearchProductTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC004_SearchProductTest@64f981e2]" started-at="2026-01-05T01:55:07 IST" name="setup" finished-at="2026-01-05T01:55:09 IST" duration-ms="2096" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_pruductSearch()[pri:0, instance:testCases.TC004_SearchProductTest@64f981e2]" started-at="2026-01-05T01:55:09 IST" name="verify_pruductSearch" finished-at="2026-01-05T01:55:13 IST" duration-ms="3311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_pruductSearch -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC004_SearchProductTest@64f981e2]" started-at="2026-01-05T01:55:13 IST" name="tearDown" finished-at="2026-01-05T01:55:13 IST" duration-ms="340" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC004_SearchProductTest -->
+      <class name="testCases.TC002_loginTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_loginTest@46f902e0]" started-at="2026-01-05T01:55:03 IST" name="setup" finished-at="2026-01-05T01:55:05 IST" duration-ms="2307" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="Verify_Login()[pri:0, instance:testCases.TC002_loginTest@46f902e0]" started-at="2026-01-05T01:55:05 IST" name="Verify_Login" finished-at="2026-01-05T01:55:07 IST" duration-ms="1563" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Verify_Login -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC002_loginTest@46f902e0]" started-at="2026-01-05T01:55:07 IST" name="tearDown" finished-at="2026-01-05T01:55:07 IST" duration-ms="288" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC002_loginTest -->
+      <class name="testCases.TC001_AccountRegistrationTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC001_AccountRegistrationTest@73971965]" started-at="2026-01-05T01:54:56 IST" name="setup" finished-at="2026-01-05T01:55:00 IST" duration-ms="3371" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="Verify_Account_Registration()[pri:0, instance:testCases.TC001_AccountRegistrationTest@73971965]" started-at="2026-01-05T01:55:00 IST" name="Verify_Account_Registration" finished-at="2026-01-05T01:55:03 IST" duration-ms="3105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Verify_Account_Registration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC001_AccountRegistrationTest@73971965]" started-at="2026-01-05T01:55:03 IST" name="tearDown" finished-at="2026-01-05T01:55:03 IST" duration-ms="311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC001_AccountRegistrationTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

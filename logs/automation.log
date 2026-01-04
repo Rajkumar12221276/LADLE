@@ -1,0 +1,403 @@
+23:04:33.232 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@3f07b12c: 81 ms
+23:04:33.257 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@3381b4fc: 17 ms
+23:04:33.268 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@c1bd0be: 11 ms
+23:04:33.280 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@3f0846c6: 12 ms
+23:04:33.290 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@6941827a: 10 ms
+23:04:33.292 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@5a7005d: 0 ms
+23:04:47.751 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+23:04:48.045 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+23:04:53.578 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+23:04:53.600 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+23:04:53.722 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+23:04:54.199 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+23:05:08.627 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+23:09:45.130 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+23:09:45.477 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+23:09:52.185 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+23:09:52.215 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+23:09:52.322 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+23:09:52.839 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+23:10:07.615 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+23:17:34.615 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+23:17:34.968 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+23:17:38.926 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+23:17:38.960 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+23:17:39.093 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+23:17:39.638 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+23:17:55.578 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+23:20:34.091 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+23:20:34.543 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+23:20:43.871 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+23:20:43.906 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+23:20:44.060 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+23:20:44.863 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+23:20:57.580 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+23:20:59.444 [main] INFO  testCases.TC002_loginTest - Finished TC002_loginTest
+23:22:28.132 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+23:22:28.441 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+23:22:31.027 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+23:22:31.052 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+23:22:31.179 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+23:22:31.561 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+23:22:33.031 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message--
+23:22:33.751 [main] INFO  testCases.TC001_AccountRegistrationTest - Test Case Finished--
+23:22:35.902 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+23:22:37.100 [main] INFO  testCases.TC002_loginTest - Finished TC002_loginTest
+23:51:06.991 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+23:52:52.086 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\grouping.xml"
+23:54:29.674 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+23:54:30.072 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+23:54:34.860 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+23:54:34.883 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+23:54:35.008 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+23:54:35.455 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+23:54:36.919 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message--
+23:54:37.445 [main] INFO  testCases.TC001_AccountRegistrationTest - Test Case Finished--
+23:54:39.589 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+23:54:40.875 [main] INFO  testCases.TC002_loginTest - Finished TC002_loginTest
+23:54:42.784 [main] INFO  testCases.TC004_SearchProductTest -  Starting TC_004_SearchProductTest 
+23:57:28.527 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+23:57:28.870 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+23:57:32.049 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+23:57:32.101 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+23:57:32.231 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+23:57:32.693 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+23:57:34.140 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message--
+23:57:34.632 [main] INFO  testCases.TC001_AccountRegistrationTest - Test Case Finished--
+23:57:36.572 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+23:57:37.763 [main] INFO  testCases.TC002_loginTest - Finished TC002_loginTest
+23:57:39.654 [main] INFO  testCases.TC004_SearchProductTest -  Starting TC_004_SearchProductTest 
+00:03:51.989 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+00:03:52.367 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+00:03:55.211 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+00:03:55.250 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+00:03:55.375 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+00:03:55.754 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+00:03:57.202 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message--
+00:03:57.615 [main] INFO  testCases.TC001_AccountRegistrationTest - Test Case Finished--
+00:03:59.559 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+00:04:00.763 [main] INFO  testCases.TC002_loginTest - Finished TC002_loginTest
+00:04:02.683 [main] INFO  testCases.TC004_SearchProductTest -  Starting TC_004_SearchProductTest 
+00:09:37.570 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+00:09:37.856 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+00:09:40.351 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+00:09:40.370 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+00:09:40.502 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+00:09:40.902 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+00:09:42.432 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message--
+00:09:42.878 [main] INFO  testCases.TC001_AccountRegistrationTest - Test Case Finished--
+00:09:44.958 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+00:09:46.123 [main] INFO  testCases.TC002_loginTest - Finished TC002_loginTest
+00:09:48.045 [main] INFO  testCases.TC004_SearchProductTest -  Starting TC_004_SearchProductTest 
+00:09:48.811 [main] INFO  testCases.TC004_SearchProductTest -  Finished TC_004_SearchProductTest 
+00:11:09.907 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+00:11:10.186 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+00:11:12.571 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+00:11:12.591 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+00:11:12.713 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+00:11:13.082 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+00:11:14.529 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message--
+00:11:14.971 [main] INFO  testCases.TC001_AccountRegistrationTest - Test Case Finished--
+00:11:16.899 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+00:11:17.980 [main] INFO  testCases.TC002_loginTest - Finished TC002_loginTest
+00:11:19.841 [main] INFO  testCases.TC004_SearchProductTest -  Starting TC_004_SearchProductTest 
+00:11:20.631 [main] INFO  testCases.TC004_SearchProductTest -  Finished TC_004_SearchProductTest 
+00:18:13.462 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+00:18:13.840 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+00:18:16.756 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+00:18:16.784 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+00:18:16.917 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+00:18:17.324 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+00:18:18.820 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message--
+00:18:19.274 [main] INFO  testCases.TC001_AccountRegistrationTest - Test Case Finished--
+00:18:21.261 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+00:18:22.441 [main] INFO  testCases.TC002_loginTest - Finished TC002_loginTest
+00:18:24.298 [main] INFO  testCases.TC004_SearchProductTest -  Starting TC_004_SearchProductTest 
+00:18:25.058 [main] INFO  testCases.TC004_SearchProductTest -  Finished TC_004_SearchProductTest 
+00:18:26.759 [main] INFO  testCases.TC005_AddToCartPageTest - Starting TC_005_AddToCartPageTest
+00:22:26.672 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+00:22:27.011 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+00:22:29.889 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+00:22:29.912 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+00:22:30.048 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+00:22:30.494 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+00:22:32.025 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message--
+00:22:32.472 [main] INFO  testCases.TC001_AccountRegistrationTest - Test Case Finished--
+00:22:34.362 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+00:22:35.536 [main] INFO  testCases.TC002_loginTest - Finished TC002_loginTest
+00:22:37.257 [main] INFO  testCases.TC004_SearchProductTest -  Starting TC_004_SearchProductTest 
+00:22:38.065 [main] INFO  testCases.TC004_SearchProductTest -  Finished TC_004_SearchProductTest 
+00:22:39.798 [main] INFO  testCases.TC005_AddToCartPageTest - Starting TC_005_AddToCartPageTest
+00:27:47.230 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+00:27:47.645 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+00:27:53.795 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+00:27:53.833 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+00:27:53.942 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+00:27:54.542 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+00:27:56.003 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message--
+00:27:56.646 [main] INFO  testCases.TC001_AccountRegistrationTest - Test Case Finished--
+00:27:58.647 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+00:27:59.984 [main] INFO  testCases.TC002_loginTest - Finished TC002_loginTest
+00:28:01.900 [main] INFO  testCases.TC004_SearchProductTest -  Starting TC_004_SearchProductTest 
+00:28:04.700 [main] INFO  testCases.TC005_AddToCartPageTest - Starting TC_005_AddToCartPageTest
+00:31:11.737 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+00:31:12.077 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+00:31:15.025 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+00:31:15.047 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+00:31:15.178 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+00:31:15.593 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+00:31:17.070 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message--
+00:31:17.532 [main] INFO  testCases.TC001_AccountRegistrationTest - Test Case Finished--
+00:31:19.466 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+00:31:20.745 [main] INFO  testCases.TC002_loginTest - Finished TC002_loginTest
+00:31:22.727 [main] INFO  testCases.TC004_SearchProductTest -  Starting TC_004_SearchProductTest 
+00:31:25.762 [main] INFO  testCases.TC005_AddToCartPageTest - Starting TC_005_AddToCartPageTest
+00:36:24.266 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+00:36:24.639 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+00:36:27.671 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+00:36:27.696 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+00:36:27.809 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+00:36:28.215 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+00:36:29.664 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message--
+00:36:30.099 [main] INFO  testCases.TC001_AccountRegistrationTest - Test Case Finished--
+00:36:32.012 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+00:36:33.189 [main] INFO  testCases.TC002_loginTest - Finished TC002_loginTest
+00:36:34.971 [main] INFO  testCases.TC004_SearchProductTest -  Starting TC_004_SearchProductTest 
+00:36:38.287 [main] INFO  testCases.TC004_SearchProductTest -  Finished TC_004_SearchProductTest 
+00:36:40.159 [main] INFO  testCases.TC005_AddToCartPageTest - Starting TC_005_AddToCartPageTest
+00:40:39.373 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+00:40:39.778 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+00:40:42.689 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+00:40:42.712 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+00:40:42.831 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+00:40:43.259 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+00:40:44.754 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message--
+00:40:45.335 [main] INFO  testCases.TC001_AccountRegistrationTest - Test Case Finished--
+00:40:47.350 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+00:40:48.493 [main] INFO  testCases.TC002_loginTest - Finished TC002_loginTest
+00:40:50.508 [main] INFO  testCases.TC004_SearchProductTest -  Starting TC_004_SearchProductTest 
+00:40:53.747 [main] INFO  testCases.TC004_SearchProductTest -  Finished TC_004_SearchProductTest 
+00:40:55.691 [main] INFO  testCases.TC005_AddToCartPageTest - Starting TC_005_AddToCartPageTest
+00:46:00.636 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+00:46:00.963 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+00:46:03.655 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+00:46:03.684 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+00:46:03.845 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+00:46:04.229 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+00:46:05.693 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message--
+00:46:06.209 [main] INFO  testCases.TC001_AccountRegistrationTest - Test Case Finished--
+00:46:08.309 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+00:46:09.467 [main] INFO  testCases.TC002_loginTest - Finished TC002_loginTest
+00:52:24.154 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+00:52:24.502 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+00:52:27.605 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+00:52:27.636 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+00:52:27.817 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+00:52:28.296 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+00:52:29.751 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message--
+00:52:30.184 [main] INFO  testCases.TC001_AccountRegistrationTest - Test Case Finished--
+00:52:32.312 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+00:52:33.585 [main] INFO  testCases.TC002_loginTest - Finished TC002_loginTest
+00:53:02.604 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+00:53:02.922 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+00:53:05.272 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+00:53:05.295 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+00:53:05.414 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+00:53:05.763 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+00:53:07.201 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message--
+00:53:07.640 [main] INFO  testCases.TC001_AccountRegistrationTest - Test Case Finished--
+00:53:09.381 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+00:53:10.493 [main] INFO  testCases.TC002_loginTest - Finished TC002_loginTest
+00:58:21.127 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+00:58:21.493 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+00:58:27.195 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+00:58:27.280 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+00:58:27.430 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+00:58:27.871 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+00:58:29.338 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message--
+00:58:29.785 [main] INFO  testCases.TC001_AccountRegistrationTest - Test Case Finished--
+00:58:31.920 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+00:58:33.084 [main] INFO  testCases.TC002_loginTest - Finished TC002_loginTest
+01:09:25.910 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MDREHA~1\AppData\Local\Temp\testng-eclipse-334860745\testng-customsuite.xml"
+01:09:26.241 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+01:09:26.244 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+01:09:26.247 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:09:26.247 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:09:26.247 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:09:26.247 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:09:26.249 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:09:26.249 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:09:26.255 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+01:09:26.267 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 11 ms.
+01:09:26.268 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:09:26.269 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:09:26.270 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:09:26.270 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:09:26.271 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:09:26.271 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:09:26.273 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:09:26.273 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:09:26.274 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:09:26.274 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:09:26.277 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:09:26.277 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:09:26.277 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:09:26.277 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:09:26.278 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:09:26.279 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:09:26.281 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:09:26.281 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:09:26.281 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:09:26.281 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:09:26.295 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\AppData\Local\Temp\testng-eclipse-334860745\testng-customsuite.xml
+
+01:09:26.316 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 6 ms.
+01:09:26.503 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@3c989952: 63 ms
+01:09:26.516 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@758a34ce: 13 ms
+01:09:26.528 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@66b7550d: 12 ms
+01:09:26.536 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@6da00fb9: 7 ms
+01:09:26.541 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@5d2a4eed: 5 ms
+01:09:26.542 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@57459491: 1 ms
+01:13:09.889 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+01:13:10.288 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+01:23:10.956 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\test-output\testng-failed.xml"
+01:23:11.405 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\test-output\testng-failed.xml
+
+01:27:48.381 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+01:27:48.679 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+01:32:24.362 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+01:32:24.710 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+01:35:08.154 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+01:35:08.483 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+01:37:07.176 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+01:37:07.478 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+01:41:11.960 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+01:41:12.299 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+01:46:16.962 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+01:46:17.471 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+01:50:00.201 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\MDREHA~1\AppData\Local\Temp\testng-eclipse--774676294\testng-customsuite.xml"
+01:50:00.630 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+01:50:00.636 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+01:50:00.639 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:50:00.639 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:50:00.640 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:50:00.640 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:50:00.642 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:50:00.642 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:50:00.654 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 8 ms.
+01:50:00.672 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 18 ms.
+01:50:00.675 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+01:50:00.676 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+01:50:00.678 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:50:00.678 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:50:00.679 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:50:00.679 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:50:00.681 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:50:00.682 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:50:00.682 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:50:00.682 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:50:00.687 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:50:00.687 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:50:00.687 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:50:00.687 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:50:00.689 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:50:00.689 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:50:00.691 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:50:00.691 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:50:00.691 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:50:00.693 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:50:00.707 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\AppData\Local\Temp\testng-eclipse--774676294\testng-customsuite.xml
+
+01:50:00.735 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 7 ms.
+01:50:01.025 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@3c989952: 107 ms
+01:50:01.047 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@758a34ce: 21 ms
+01:50:01.066 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@66b7550d: 19 ms
+01:50:01.081 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@6da00fb9: 15 ms
+01:50:01.093 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@5d2a4eed: 11 ms
+01:50:01.094 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@57459491: 1 ms
+01:50:11.655 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+01:50:12.057 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+01:52:17.377 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+01:52:17.902 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+01:52:22.013 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+01:52:22.046 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+01:52:22.246 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+01:52:22.899 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+01:52:24.519 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message--
+01:52:34.588 [main] ERROR testCases.TC001_AccountRegistrationTest - Test Case Failed--
+01:52:34.588 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug Logs
+01:52:37.483 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+01:52:39.105 [main] INFO  testCases.TC002_loginTest - Finished TC002_loginTest
+01:54:55.088 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml"
+01:54:55.960 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\md  rehan\Downloads\TESTING\OpenCartV121\testng.xml
+
+01:55:00.059 [main] INFO  testCases.TC001_AccountRegistrationTest - --Started TC001_Account_RegistrationTest--
+01:55:00.092 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking On MyAccount--
+01:55:00.254 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicking on Register--
+01:55:00.712 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details--
+01:55:02.408 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message--
+01:55:03.148 [main] INFO  testCases.TC001_AccountRegistrationTest - Test Case Finished--
+01:55:05.822 [main] INFO  testCases.TC002_loginTest - Starting TC002_loginTest
+01:55:07.382 [main] INFO  testCases.TC002_loginTest - Finished TC002_loginTest
